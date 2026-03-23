@@ -1,0 +1,9 @@
+{
+  "java.project.sourcePaths": [
+    "backend/src",
+    "frontend/src"
+  ],
+  "java.configuration.updateBuildConfiguration": "interactive",
+  "java.project.outputPath": "build",
+  "java.project.referencedLibraries": []
+}
