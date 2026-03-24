@@ -32,7 +32,7 @@ public class ExpenseTrackerGUI extends JFrame {
 
     public ExpenseTrackerGUI() {
         // Update DB credentials here if needed.
-        DatabaseConnection db = new DatabaseConnection("localhost", "expense_tracker", "root", "Gandhar@13");
+        DatabaseConnection db = new DatabaseConnection("localhost", "expense_tracker", "root", "");
         this.dao = new ExpenseDAO(db);
 
         setTitle("Aura Expense Studio");
